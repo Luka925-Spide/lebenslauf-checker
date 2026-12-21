@@ -1,2 +1,11 @@
 __pycache__/
 .pytest_cache/
+
+# Lokale Python-Umgebungen
+.venv/
+venv/
+
+# Lokale Konfiguration
+.env
+.env.*
+!.env.example
